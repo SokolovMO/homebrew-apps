@@ -1,6 +1,6 @@
 cask "multishift" do
-  version "0.4.2,15"
-  sha256 "9bb7164a856c294ffab83205a16c8188a98c817f185360f53c81e10f1a0134a6"
+  version "0.4.3,16"
+  sha256 "2cd0a8ecad53abd4b97a81777b6452c32d94b8b24764b5be5531026ac7ab776b"
 
   url "https://sokolovmo.ru/multishift/MultiShift-#{version.csv.first}-#{version.csv.second}-arm64.dmg"
   name "MultiShift"

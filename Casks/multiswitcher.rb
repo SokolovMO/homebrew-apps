@@ -1,6 +1,6 @@
 cask "multiswitcher" do
-  version "0.4.5,79"
-  sha256 "adacdb5daddde8a4d3b63af6a9641107c6debf2625ec916f61e7dbf3b383325a"
+  version "0.4.6,80"
+  sha256 "279d238f853e1a934e2ac0c2c4112ec06ab2dea5c3edf014f406a1ff756fa154"
 
   url "https://sokolovmo.ru/multiswitcher/MultiSwitcher-#{version.csv.first}-#{version.csv.second}-arm64.dmg"
   name "MultiSwitcher"
