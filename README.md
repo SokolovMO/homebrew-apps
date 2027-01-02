@@ -1,7 +1,7 @@
 # Multi apps for Homebrew
 
-Official third-party tap for MultiSwitcher and MultiShift. Homebrew 7+ and Apple Silicon.
-MultiSwitcher requires macOS 15+; MultiShift requires macOS 14+.
+Official third-party tap for MultiSwitcher, MultiShift and ReturnKit (free). Homebrew 7+ and Apple Silicon.
+MultiSwitcher requires macOS 15+; MultiShift and ReturnKit require macOS 14+.
 
 ## Install
 
@@ -9,6 +9,7 @@ MultiSwitcher requires macOS 15+; MultiShift requires macOS 14+.
 brew tap SokolovMO/apps
 HOMEBREW_MULTI_APPS_ALLOW_UNNOTARIZED=1 brew install --cask SokolovMO/apps/multiswitcher
 HOMEBREW_MULTI_APPS_ALLOW_UNNOTARIZED=1 brew install --cask SokolovMO/apps/multishift
+HOMEBREW_MULTI_APPS_ALLOW_UNNOTARIZED=1 brew install --cask SokolovMO/apps/returnkit
 ```
 
 The apps are not Apple-notarized. `HOMEBREW_MULTI_APPS_ALLOW_UNNOTARIZED=1` explicitly asks the cask to verify the code
